@@ -1,14 +1,9 @@
-# countdown
+# countdown-cli
 
-Terminal countdown timer
+Countdown timer and date calculator. Zero-dependency, single-file Python CLI.
 
 ## Usage
 
 ```bash
 python3 countdown.py --help
 ```
-
-## Features
-
-- Zero dependencies (Python 3.8+)
-- Single file implementation
